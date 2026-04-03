@@ -1,0 +1,12 @@
+langchain_community
+langchain_openai
+langchain_text_splitters
+langchain_core
+langgraph
+python-dotenv
+pydantic
+pypdf
+langchain_huggingface
+langchain_groq
+sentence-transformers
+faiss-cpu
